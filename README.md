@@ -22,3 +22,5 @@ How to Run
 2. Place both files in the same folder.
 3. Open a terminal in that folder.
 4. Run
+```bash
+python main.py
